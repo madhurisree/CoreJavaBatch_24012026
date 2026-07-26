@@ -1,0 +1,104 @@
+# Quick Fix Guide - Student ID Input Bug
+
+## ❌ BEFORE (BROKEN)
+
+```java
+public void addMarksForStudent() {
+    System.out.println("\n=== ADD MARKS FOR STUDENT ===");
+
+    System.out.print("Enter Student ID: ");
+    int studentId = inputManager.getMenuChoice();  // ❌ WRONG!
+
+    // ... rest of code
+}
+```
+
+**Problem**: Using `getMenuChoice()` only accepts 1-6
+**Symptom**: Can't add marks for student ID 101, 102, etc.
+
+---
+
+## ✅ AFTER (FIXED)
+
+```java
+public void addMarksForStudent() {
+    System.out.println("\n=== ADD MARKS FOR STUDENT ===");
+
+    int studentId = inputManager.getStudentId();  // ✅ CORRECT!
+
+    // ... rest of code
+}
+```
+
+**Solution**: Using `getStudentId()` accepts any positive integer
+**Result**: Can add marks for any valid student ID
+
+---
+
+## What Changed
+
+### Method: `getMenuChoice()` (Menu Selection)
+```java
+// For selecting menu options 1-6
+if (choice >= 1 && choice <= 6) {  // Only 1-6 allowed
+    break;
+}
+```
+
+### Method: `getStudentId()` (Student ID Input)
+```java
+// For entering student ID (any positive integer)
+if (studentId > 0) {  // Any positive number allowed
+    break;
+}
+```
+
+---
+
+## Fixes Applied To
+
+### 1. addMarksForStudent() - Line 44
+```
+Before: int studentId = inputManager.getMenuChoice();
+After:  int studentId = inputManager.getStudentId();
+```
+
+### 2. viewStudentInfo() - Line 90
+```
+Before: int studentId = inputManager.getMenuChoice();
+After:  int studentId = inputManager.getStudentId();
+```
+
+---
+
+## Test It Now!
+
+### Run the application:
+```bash
+cd "E:\Varshini_learning_Videos\CoreJava_Programmes_24012026\CoreJava_Batch"
+java -cp bin com.example.studentgradesystem.Main
+```
+
+### Try this sequence:
+1. Menu → **1** (Add Student)
+   - ID: **101**
+   - Name: **John Doe**
+
+2. Menu → **2** (Add Marks) ✅ NOW WORKS!
+   - ID: **101** ← Can enter any positive number!
+   - Maths: **85**
+   - Science: **88**
+   - English: **75**
+
+3. Menu → **5** (Statistics) - See the grade!
+
+---
+
+## ✅ Status
+
+- [x] Code Fixed
+- [x] Compiled Successfully
+- [x] Ready to Use
+
+**The bug is FIXED! You can now add marks for any student ID.** 🎉
+

@@ -1,0 +1,205 @@
+====================================================================
+              QUICK START GUIDE
+         Simple Calculator System - Core Java Project
+====================================================================
+
+FASTEST WAY TO GET STARTED:
+
+1. OPEN TERMINAL/COMMAND PROMPT
+
+2. NAVIGATE TO PROJECT FOLDER:
+   cd "E:\Varshini_learning_Videos\CoreJava_Programmes_24012026\CoreJava_Batch"
+
+3. COMPILE (One Command):
+   javac -d bin src/com/example/simplecalculator/model/CalculatorData.java src/com/example/simplecalculator/service/CalculatorService.java src/com/example/simplecalculator/util/InputUtil.java src/com/example/simplecalculator/util/ValidationUtil.java src/com/example/simplecalculator/main/CalculatorApp.java
+
+4. RUN:
+   java -cp bin com.example.simplecalculator.main.CalculatorApp
+
+5. FOLLOW PROMPTS:
+   - Enter two numbers when asked
+   - Choose an option (1-8) from the menu
+   - Follow the on-screen instructions
+   - Choose option 8 to exit
+
+====================================================================
+WHAT EACH MENU OPTION DEMONSTRATES
+====================================================================
+
+1. Addition              → Basic arithmetic
+2. Subtraction          → Basic arithmetic
+3. Multiplication       → Basic arithmetic
+4. Division             → Arithmetic + error handling
+5. Swap Numbers         → PASS-BY-VALUE (core concept!)
+6. Modify Object        → REFERENCE COPY (core concept!)
+7. Type Casting         → Data type conversion
+8. Exit                 → Graceful shutdown
+
+====================================================================
+KEY LEARNING POINTS
+====================================================================
+
+PASS-BY-VALUE (Option 5):
+When you swap numbers, the changes DON'T persist outside the method.
+This is because primitive types (int, double, etc.) are COPIED when
+passed to a method.
+
+REFERENCE COPY (Option 6):
+When you modify an object, the changes DO persist outside the method.
+This is because objects are REFERENCED (not copied) when passed to a
+method. Any changes affect the original object.
+
+====================================================================
+PROJECT FILES CREATED
+====================================================================
+
+Source Code (src/com/example/simplecalculator/):
+✓ model/CalculatorData.java       - Data storage class
+✓ service/CalculatorService.java  - Business logic
+✓ util/InputUtil.java             - Input handling
+✓ util/ValidationUtil.java        - Input validation
+✓ main/CalculatorApp.java         - Main application
+
+Documentation:
+✓ SIMPLE_CALCULATOR_README.md     - Detailed documentation
+✓ PROJECT_SUMMARY.txt             - This overview
+✓ QUICK_START.txt                 - Quick start guide
+
+Compiled Code (auto-generated in bin/):
+✓ bin/com/example/simplecalculator/.../*.class
+
+====================================================================
+SAMPLE SESSION
+====================================================================
+
+$ java -cp bin com.example.simplecalculator.main.CalculatorApp
+
+======================================================
+   SIMPLE CALCULATOR SYSTEM - CORE JAVA PROJECT
+     (Demonstrating All Core Java Concepts)
+======================================================
+
+[INFO] Please enter two numbers for calculator operations:
+  Enter Number 1: 20
+  Enter Number 2: 5
+
+[OK] Calculator initialized with your numbers.
+
+======================================================
+                    CALCULATOR MENU
+======================================================
+  1. Addition
+  2. Subtraction
+  3. Multiplication
+  4. Division
+  5. Swap Numbers (Pass-by-Value Demo)
+  6. Modify Object Data (Reference Copy Demo)
+  7. Type Casting Demo
+  8. Exit
+======================================================
+
+>> Enter your choice (1-8): 1
+
+[OPERATION] ADDITION
+
+[OK] Addition Result: 25.0
+
+--- Calculator Data ---
+Number 1: 20.0
+Number 2: 5.0
+Result: 25.0
+Last Operation: Addition
+
+======================================================
+                    CALCULATOR MENU
+======================================================
+...
+
+>> Enter your choice (1-8): 8
+
+[INFO] Thank you for using Simple Calculator! Goodbye!
+
+--- STATISTICS ---
+Total operations performed: 1
+App launch count (static variable): 1
+
+[OK] Scanner closed properly.
+
+====================================================================
+JAVA CONCEPTS COVERED
+====================================================================
+
+✓ Variables (int, double, float, char, boolean, String)
+✓ Operators (arithmetic, relational, logical)
+✓ Type Casting (explicit and implicit)
+✓ Variable Scope (local, instance, static)
+✓ Pass by Value (primitives example)
+✓ Reference Copy (objects example)
+✓ Scanner for Input
+✓ Conditionals (if, switch)
+✓ Loops (do-while)
+✓ Package Organization
+✓ Encapsulation
+✓ Method Design
+✓ Error Handling
+
+====================================================================
+TROUBLESHOOTING
+====================================================================
+
+Problem: "Cannot find symbol"
+Solution: Make sure you're in the correct directory and all files
+          are in the src folder with correct package structure.
+
+Problem: "ClassNotFoundException"
+Solution: Check that 'bin' folder exists and has .class files.
+          Use: java -cp bin com.example.simplecalculator.main.CalculatorApp
+
+Problem: Input not working
+Solution: Make sure you enter numbers and press Enter.
+          Invalid input will show an error message.
+
+====================================================================
+NEXT STEPS
+====================================================================
+
+After running this project:
+
+1. Review the source code and understand each concept
+2. Modify the code to add new operations
+3. Experiment with different input values
+4. Try the pass-by-value and reference demos multiple times
+5. Add new features (e.g., power operation, square root)
+6. Create additional utility methods
+7. Add logging or file output
+8. Study how objects vs primitives behave differently
+
+====================================================================
+USEFUL COMMANDS
+====================================================================
+
+Clean up compiled files:
+    rmdir /s /q bin
+
+Recompile everything:
+    javac -d bin src/com/example/simplecalculator/model/CalculatorData.java src/com/example/simplecalculator/service/CalculatorService.java src/com/example/simplecalculator/util/InputUtil.java src/com/example/simplecalculator/util/ValidationUtil.java src/com/example/simplecalculator/main/CalculatorApp.java
+
+List all .class files:
+    dir /s bin
+
+View source files:
+    dir /s src
+
+====================================================================
+HAPPY LEARNING!
+====================================================================
+
+This project provides hands-on experience with Core Java concepts.
+Run it multiple times, try different inputs, and understand how each
+part of the code works. The pass-by-value and reference copy demos
+are the most important - run them several times to grasp the concepts!
+
+For more information, see SIMPLE_CALCULATOR_README.md
+
+====================================================================
+
